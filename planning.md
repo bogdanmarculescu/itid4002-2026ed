@@ -33,3 +33,16 @@ So that I can assess the effectiveness of measure
 5. [ ] Include visualization - division performance data over time
 6. [ ] Include visualization - graph/boxplot survey answers by question
 7. [ ] Include visualization - compare boxplots across different Surveys
+
+# Git
+
+## Starting and setting up a new repository
+
+``` git init ```
+
+## Adding files to git
+
+``` 
+git add filename.py
+git add .
+ ```
