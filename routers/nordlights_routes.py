@@ -14,6 +14,12 @@ async def get_employees(request: Request):
     employees = service.get_employee_data()
     return [asdict(employee) for employee in employees]
 
+@router.get("/quarters")
+async def get_quarters(request: Request):
+    service = request.app.state.quarter_service
+    quarters = service.get_quarter_data()
+    return [asdict(quarter) for quarter in quarters]
+
 
 
 

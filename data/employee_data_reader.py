@@ -1,7 +1,41 @@
 import csv
 from pathlib import Path
+from unittest import case
 
 from model.employee import Employee
+from model.quarter import Quarter
+
+
+def read_quarter_data() -> list[Quarter]:
+    data_dir = Path(__file__).parent
+
+    filename = 'division_performance.csv'
+    file_path = data_dir / filename
+    result = []
+    with open(file_path) as csvfile:
+        reader = csv.DictReader(csvfile)
+        for row in reader:
+            quart = Quarter(
+                division=handle_division(row['division']),
+                quarter=row['quarter'],
+                oee_pct=float(row['oee_pct']),
+                scrap_rate_pct=float(row['scrap_rate_pct']),
+                absenteeism_rate_pct=float(row['absenteeism_rate_pct']),
+                employee_turnover_ann_pct=float(row['employee_turnover_ann_pct']),
+            )
+            result.append(quart)
+    return result
+
+
+def handle_division(division: str) -> int:
+    if division == 'Division 1':
+        return 1
+    elif division == 'Division 2':
+        return 2
+    elif division == 'Division 3':
+        return 3
+    else:
+        return 0
 
 def read_employee_data() -> list[Employee]:
     # some code to read from the file
