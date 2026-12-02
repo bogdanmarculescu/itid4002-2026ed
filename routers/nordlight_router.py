@@ -1,4 +1,5 @@
-from fastapi import APIRouter
+import requests
+from fastapi import APIRouter, HTTPException, Request
 from services import nordlight_service
 
 router = APIRouter(
@@ -6,12 +7,18 @@ router = APIRouter(
     tags=["nordlight"],
 )
 
-nordlight_service = nordlight_service.NordlightService()
+#nordlight_service = nordlight_service.NordlightService()
 
 @router.get("/employees")
-async def get_employees():
+async def get_employees(request: Request):
     #I want to get the data for all employees
     # an external service
-    return nordlight_service.get_employees()
+    ns = request.app.state.nordlight_service
+    return ns.get_employees()
 
+@router.get("/quarter")
+async def get_quarter(request: Request):
+    # service that handles this gets called
+    ns = request.app.state.nordlight_service
+    return ns.get_quarters()
 
