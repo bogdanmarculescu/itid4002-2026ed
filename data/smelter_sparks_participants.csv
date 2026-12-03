@@ -1,0 +1,101 @@
+employee_id,division,tenure_years,role_type,role_level,shift,union_member,A1_free_to_decide,A2_manager_gives_choice,A3_pressured_rev,A4_feel_capable,A5_have_skills,A6_rarely_succeed_rev,A7_feel_i_belong,A8_colleagues_care,A9_feel_isolated_rev,A10_work_meaningful,A11_work_because_have_to_rev,B1_purposeful_work_life,B2_competent_capable,B3_engaged_daily_tasks,B4_relationships_rewarding,B5_optimistic_future,B6_feel_positive_energized,B7_feel_stressed_rev,B8_feel_content_satisfied,B9_feel_exhausted_rev,B10_sense_of_belonging,B11_feel_job_secure,C1_clear_targets,C2_useful_feedback,C3_poor_perf_addressed,C4_recognized_rewarded,C5_workload_manageable,C6_training_access,C7_career_path_visible,E1_physically_safe,E2_psych_safe_speak_up,E3_manager_takes_safety_seriously,program_participant,program_effect
+EMP0015,Division 1,5.1,White collar,Engineer,Afternoon,Yes,3,3,5,3,5,3,3,3,2,3,2,1,2,3,1,3,3,2,3,2,2,1,3,2,3,2,4,2,2,2,2,3,1,boost
+EMP0282,Division 2,9.4,Blue collar,Operator,Night,Yes,5,4,3,4,3,4,5,4,2,2,2,3,4,5,2,4,5,4,3,4,2,3,3,3,3,3,3,2,2,4,2,3,1,boost
+EMP0031,Division 1,9.4,White collar,Specialist,Night,Yes,3,2,3,4,3,2,3,4,4,3,3,3,2,5,4,3,4,1,4,3,2,2,2,3,2,2,3,3,1,3,2,3,1,boost
+EMP0265,Division 2,2.7,Blue collar,Senior operator,Morning,Yes,4,4,4,2,4,3,4,4,3,4,3,3,4,5,4,6,2,3,4,2,3,3,2,3,3,2,4,3,2,3,3,4,1,boost
+EMP0376,Division 2,4.4,Blue collar,Senior operator,Morning,Yes,3,3,3,4,3,2,5,4,2,2,3,5,4,4,4,5,4,4,4,3,3,4,4,3,2,3,4,3,2,3,2,3,1,boost
+EMP0476,Division 2,2.0,Blue collar,Operator,Morning,Yes,5,4,1,4,3,3,4,3,1,3,3,4,5,6,5,5,5,1,5,2,2,3,3,2,3,4,2,4,3,5,4,4,1,boost
+EMP0361,Division 2,14.5,Blue collar,Operator,Night,Yes,4,4,4,2,4,2,3,4,2,3,4,4,5,6,3,5,5,3,4,3,3,3,2,3,2,2,2,3,2,4,3,3,1,boost
+EMP0505,Division 2,18.3,Blue collar,Operator,Night,No,4,3,1,5,3,3,5,3,3,4,3,4,4,5,3,4,4,2,4,2,3,4,2,4,4,3,3,3,3,5,3,3,1,boost
+EMP0501,Division 2,20.8,Blue collar,Operator,Morning,Yes,4,2,2,5,3,3,3,5,2,2,3,4,4,4,4,5,4,2,5,2,3,4,2,3,3,1,3,3,2,3,3,4,1,boost
+EMP0197,Division 1,6.9,Blue collar,Senior operator,Morning,Yes,2,4,3,4,4,2,4,3,3,3,4,4,3,5,2,4,2,3,3,4,3,2,3,2,3,2,2,3,2,3,3,3,1,boost
+EMP0489,Division 2,1.7,Blue collar,Team lead,Morning,No,3,3,4,3,4,4,3,3,2,3,4,4,3,4,3,5,3,2,4,3,4,2,3,3,3,2,4,3,2,3,2,3,1,boost
+EMP0415,Division 2,13.4,White collar,Specialist,Morning,No,3,5,3,4,4,4,3,4,2,4,4,4,4,5,4,4,5,4,4,2,3,3,4,4,3,2,1,3,1,3,3,4,1,boost
+EMP0018,Division 1,6.2,White collar,Specialist,Night,No,3,3,2,5,3,1,3,3,2,3,2,1,5,6,1,4,2,3,3,3,2,3,3,2,2,2,2,3,3,3,3,3,1,boost
+EMP0202,Division 1,5.4,Blue collar,Team lead,Day (office),Yes,3,3,5,2,4,2,5,5,3,3,4,4,3,3,3,3,3,2,2,3,3,2,3,2,3,2,3,2,3,3,2,3,1,boost
+EMP0365,Division 2,16.6,Blue collar,Operator,Morning,Yes,4,3,2,4,3,2,3,4,1,4,3,2,3,4,4,5,5,3,4,2,3,4,2,2,3,3,2,2,3,4,3,3,1,boost
+EMP0408,Division 2,16.5,Blue collar,Senior operator,Night,No,3,4,3,4,2,3,4,5,2,3,2,3,3,5,3,5,5,1,5,4,4,4,3,2,4,3,3,3,3,4,3,3,1,boost
+EMP0358,Division 2,9.7,Blue collar,Senior operator,Morning,Yes,3,5,3,4,4,4,4,4,1,2,4,2,3,5,4,5,5,3,2,3,3,3,2,3,3,3,4,4,3,3,3,3,1,boost
+EMP0579,Division 3,3.3,Blue collar,Operator,Morning,Yes,5,5,2,5,5,1,5,5,1,5,1,6,5,6,5,7,5,1,5,1,5,5,4,4,3,4,4,4,5,4,5,4,1,boost
+EMP0126,Division 1,14.4,Blue collar,Operator,Day (office),No,3,4,3,3,5,2,3,3,5,3,2,3,3,3,4,3,3,2,2,3,3,2,2,2,2,2,2,2,2,4,1,2,1,boost
+EMP0587,Division 3,8.6,Blue collar,Operator,Night,Yes,5,5,2,5,5,2,5,5,1,5,1,5,5,7,6,6,5,1,5,1,4,4,4,4,5,5,5,3,4,5,5,4,1,boost
+EMP0360,Division 2,2.8,Blue collar,Operator,Day (office),Yes,4,3,3,3,5,3,3,5,2,3,2,5,4,4,3,6,5,3,2,3,3,2,4,3,3,3,3,3,4,4,3,2,1,boost
+EMP0431,Division 2,8.2,White collar,Specialist,Afternoon,No,4,4,4,3,3,2,4,3,2,3,4,4,2,5,3,4,4,1,4,4,3,2,4,3,4,4,3,3,2,3,2,3,1,boost
+EMP0326,Division 2,2.8,Blue collar,Operator,Night,Yes,3,4,4,3,3,3,3,3,3,4,3,4,3,4,5,4,5,5,2,2,3,3,3,1,3,2,3,2,2,4,4,2,1,boost
+EMP0552,Division 2,6.8,Blue collar,Operator,Afternoon,Yes,3,2,2,5,3,3,4,4,2,2,1,5,4,5,4,4,4,2,4,3,4,3,3,2,3,2,3,2,3,3,4,3,1,boost
+EMP0620,Division 3,3.8,Blue collar,Team lead,Night,Yes,5,5,1,5,5,1,5,5,1,5,2,5,6,6,6,7,5,1,5,1,4,5,5,4,5,4,4,4,4,5,4,5,1,boost
+EMP0173,Division 1,4.8,White collar,Engineer,Morning,No,3,4,2,3,4,3,4,3,3,2,5,4,5,3,2,4,3,3,2,5,3,2,3,2,1,4,2,3,2,3,1,3,1,boost
+EMP0279,Division 2,6.9,Blue collar,Team lead,Night,No,4,3,4,3,3,3,3,2,1,4,4,4,4,4,4,4,4,2,5,2,3,3,4,4,3,2,4,2,1,4,3,4,1,boost
+EMP0175,Division 1,12.9,White collar,Engineer,Morning,Yes,4,4,2,4,5,2,4,4,4,3,2,3,3,4,3,6,4,2,2,2,4,3,2,3,3,3,2,2,2,3,3,2,1,boost
+EMP0368,Division 2,8.8,White collar,Specialist,Morning,No,3,3,2,4,3,3,4,5,3,3,3,5,3,5,4,5,4,2,3,3,3,3,3,3,3,4,2,3,2,4,3,3,1,boost
+EMP0218,Division 1,7.7,White collar,Specialist,Morning,Yes,3,3,3,2,3,2,3,2,3,3,3,5,2,5,4,3,3,3,3,3,3,2,2,1,1,1,3,1,2,3,2,3,1,boost
+EMP0058,Division 1,6.0,Blue collar,Team lead,Day (office),Yes,3,4,3,4,4,1,2,2,4,4,2,2,3,3,2,3,3,1,3,4,3,2,2,3,2,2,2,3,2,3,2,1,1,boost
+EMP0417,Division 2,12.7,White collar,Supervisor,Afternoon,No,4,4,2,3,3,3,4,3,1,3,2,4,2,6,4,6,4,3,4,2,3,3,3,3,3,2,3,2,3,3,3,2,1,boost
+EMP0338,Division 2,3.3,Blue collar,Team lead,Day (office),No,3,4,2,3,3,3,3,4,2,3,3,4,3,4,3,5,5,3,4,2,3,3,3,3,3,2,4,4,1,4,3,4,1,boost
+EMP0603,Division 3,7.2,Blue collar,Operator,Afternoon,Yes,5,5,2,5,5,2,5,5,1,4,1,5,5,6,6,7,5,1,5,1,5,4,5,4,4,5,4,3,4,4,4,5,1,boost
+EMP0050,Division 1,9.6,Blue collar,Operator,Afternoon,Yes,2,3,2,3,3,2,2,2,4,4,4,2,2,3,4,5,3,3,4,3,3,3,2,3,3,2,3,2,1,2,3,2,1,boost
+EMP0418,Division 2,7.8,White collar,Engineer,Night,Yes,3,4,4,2,4,2,5,4,3,5,3,4,3,5,3,5,3,1,3,3,3,3,4,2,2,2,2,3,2,4,3,3,1,boost
+EMP0583,Division 3,4.6,Blue collar,Team lead,Morning,Yes,5,5,1,5,5,1,5,5,1,5,1,6,5,7,6,7,5,1,5,2,4,4,4,5,4,5,4,5,5,4,4,5,1,boost
+EMP0522,Division 2,7.6,Blue collar,Operator,Night,Yes,4,4,2,5,5,1,5,4,1,2,4,3,4,5,4,6,3,2,4,2,3,2,2,4,3,3,3,3,2,3,4,3,1,boost
+EMP0186,Division 1,16.5,Blue collar,Senior operator,Morning,Yes,3,4,4,4,3,3,3,3,3,4,3,4,3,4,3,2,4,4,4,2,4,2,2,3,3,2,1,3,1,2,2,2,1,boost
+EMP0115,Division 1,10.3,Blue collar,Operator,Afternoon,Yes,3,3,3,3,5,2,3,2,3,4,2,2,3,5,3,3,3,3,3,2,3,3,2,2,3,2,2,2,1,3,4,3,1,boost
+EMP0257,Division 1,1.8,White collar,Engineer,Afternoon,Yes,2,2,5,3,3,3,3,3,3,3,2,2,4,5,3,4,3,2,3,3,3,2,2,2,2,3,2,2,1,3,2,3,1,boost
+EMP0113,Division 1,6.5,Blue collar,Senior operator,Afternoon,Yes,4,3,4,4,4,2,2,4,3,3,3,3,1,4,3,4,3,2,4,2,2,3,3,3,3,3,1,2,3,3,3,2,1,boost
+EMP0002,Division 1,6.9,Blue collar,Operator,Night,Yes,2,3,3,3,3,2,3,4,2,4,4,4,2,3,2,4,2,3,3,2,2,2,3,2,3,2,2,3,3,4,2,3,1,boost
+EMP0357,Division 2,13.5,Blue collar,Operator,Night,Yes,3,4,2,3,2,3,5,4,3,4,3,4,4,3,4,5,2,2,3,4,3,3,3,4,4,2,2,3,3,4,3,3,1,boost
+EMP0555,Division 2,6.8,Blue collar,Senior operator,Morning,Yes,4,4,2,4,4,3,4,5,3,2,3,3,4,4,3,4,4,2,3,3,2,4,3,1,1,3,4,4,2,3,2,4,1,boost
+EMP0407,Division 2,15.5,Blue collar,Operator,Night,No,3,2,3,5,4,3,5,4,2,4,3,4,3,3,4,5,3,4,4,3,3,3,3,4,2,2,3,2,2,4,3,3,1,boost
+EMP0082,Division 1,18.7,White collar,Specialist,Afternoon,Yes,3,3,5,4,3,2,2,3,3,4,3,3,4,4,2,4,3,3,4,4,4,2,3,3,3,3,2,2,2,3,1,2,1,boost
+EMP0052,Division 1,5.3,White collar,Engineer,Afternoon,No,3,3,3,5,3,3,3,3,3,4,2,1,4,3,3,2,4,3,2,3,3,2,2,2,3,2,3,2,1,4,3,3,1,boost
+EMP0231,Division 1,21.5,Blue collar,Team lead,Night,No,4,4,3,4,4,3,2,4,2,3,3,4,4,3,2,5,3,3,2,4,3,3,4,1,3,1,2,3,1,3,1,1,1,boost
+EMP0032,Division 1,5.8,Blue collar,Team lead,Afternoon,Yes,5,2,3,3,4,3,4,3,3,3,4,3,2,3,3,3,4,3,2,3,2,2,3,2,2,2,1,2,2,3,2,1,1,boost
+EMP0386,Division 2,3.6,White collar,Specialist,Night,Yes,3,3,1,4,3,2,4,4,3,3,3,3,5,4,3,6,3,1,4,4,3,1,3,2,4,3,4,2,3,3,2,3,1,boost
+EMP0225,Division 1,5.2,Blue collar,Team lead,Afternoon,No,4,4,2,4,4,4,3,2,2,3,3,2,1,3,3,5,4,3,3,4,3,2,2,4,2,3,4,3,2,3,3,2,1,boost
+EMP0398,Division 2,3.8,Blue collar,Senior operator,Morning,Yes,4,3,3,4,4,3,3,5,2,3,3,3,2,6,5,5,3,2,3,1,3,2,4,3,3,2,4,4,2,3,4,2,1,boost
+EMP0194,Division 1,7.5,Blue collar,Senior operator,Afternoon,Yes,4,4,3,4,3,3,3,2,3,4,2,2,2,3,3,4,3,3,2,2,2,4,2,2,4,1,2,2,1,4,1,2,1,boost
+EMP0054,Division 1,9.4,Blue collar,Operator,Night,No,3,5,2,4,2,3,2,4,5,3,3,4,3,5,3,4,4,1,3,2,3,2,1,2,2,3,3,2,3,4,2,3,1,boost
+EMP0531,Division 2,5.2,White collar,Specialist,Night,Yes,3,5,2,4,3,3,3,4,3,3,3,4,4,5,2,5,5,3,3,3,4,2,2,3,2,2,3,4,2,4,4,4,1,boost
+EMP0142,Division 1,1.2,Blue collar,Operator,Morning,Yes,4,4,3,4,5,3,3,3,4,2,3,4,4,3,2,4,3,2,2,2,3,2,4,2,4,2,1,3,3,3,2,1,1,boost
+EMP0208,Division 1,12.9,Blue collar,Operator,Afternoon,Yes,3,4,3,4,4,3,3,3,4,3,4,3,3,4,1,5,4,3,3,2,2,1,4,2,2,3,2,4,4,4,2,2,1,boost
+EMP0430,Division 2,6.1,Blue collar,Senior operator,Morning,Yes,3,3,3,4,4,3,4,3,2,4,4,4,4,5,4,4,5,3,5,2,4,3,2,3,3,1,3,4,3,4,3,3,1,boost
+EMP0133,Division 1,6.4,Blue collar,Operator,Afternoon,Yes,3,3,2,3,4,3,4,2,4,3,3,1,3,4,3,5,3,3,4,3,3,2,3,3,2,3,1,3,1,3,3,3,1,boost
+EMP0192,Division 1,15.3,Blue collar,Operator,Afternoon,Yes,3,2,4,3,2,4,2,2,3,2,3,4,2,1,3,2,1,4,1,4,1,2,2,1,3,3,3,4,1,4,3,3,1,drag
+EMP0283,Division 2,13.5,Blue collar,Operator,Night,Yes,2,3,3,3,2,4,3,2,3,1,3,6,4,5,3,3,2,4,2,4,3,3,3,2,4,2,3,2,1,4,2,2,1,drag
+EMP0438,Division 2,11.4,Blue collar,Team lead,Afternoon,Yes,1,2,3,3,3,3,3,3,3,2,4,4,5,3,4,3,3,4,2,3,4,4,2,3,4,2,3,3,3,3,4,2,1,drag
+EMP0537,Division 2,20.0,Blue collar,Operator,Morning,Yes,3,3,3,2,3,3,1,3,3,2,5,3,4,3,2,4,2,2,1,4,5,3,3,4,5,2,4,2,2,4,3,3,1,drag
+EMP0572,Division 3,9.4,White collar,Specialist,Night,Yes,3,4,2,5,3,1,4,4,2,4,2,5,6,5,5,6,4,2,5,1,5,4,5,5,3,4,3,4,4,5,5,4,1,drag
+EMP0064,Division 1,9.9,Blue collar,Senior operator,Night,No,2,4,5,2,4,3,2,2,4,3,5,3,2,4,4,4,2,4,2,3,4,2,3,2,3,2,3,2,2,3,2,3,1,drag
+EMP0081,Division 1,3.8,Blue collar,Operator,Morning,No,2,2,5,3,1,5,1,3,4,2,4,5,3,1,4,2,1,4,2,3,3,3,2,5,3,3,2,1,3,3,3,2,1,drag
+EMP0273,Division 2,7.0,Blue collar,Team lead,Morning,No,2,3,5,3,3,4,2,2,3,1,4,3,5,4,3,4,1,2,4,3,3,3,3,3,2,3,3,3,2,3,3,3,1,drag
+EMP0296,Division 2,9.4,White collar,Specialist,Night,Yes,2,2,5,3,2,3,4,3,3,2,4,5,4,1,4,5,3,2,2,4,4,2,3,3,3,2,3,3,2,4,4,3,1,drag
+EMP0332,Division 2,4.7,Blue collar,Operator,Morning,Yes,3,2,4,3,2,5,3,3,3,1,5,3,3,2,6,3,4,2,2,4,3,3,2,3,3,3,3,2,3,4,3,2,1,drag
+EMP0473,Division 2,4.3,Blue collar,Senior operator,Afternoon,Yes,3,2,3,2,3,3,3,3,4,1,4,4,3,2,4,4,4,3,2,3,3,4,4,2,3,2,3,3,3,3,3,4,1,drag
+EMP0474,Division 2,3.1,Blue collar,Operator,Morning,No,2,2,4,2,2,4,2,2,3,3,3,4,3,3,4,3,1,3,2,4,3,4,2,2,2,3,3,3,3,4,3,2,1,drag
+EMP0595,Division 3,5.4,Blue collar,Operator,Afternoon,Yes,4,4,1,5,4,1,4,3,1,4,2,5,5,4,6,6,3,1,4,2,4,3,4,5,4,4,4,4,4,5,5,5,1,drag
+EMP0444,Division 2,21.0,Blue collar,Team lead,Afternoon,Yes,1,2,3,2,2,4,3,2,4,2,3,3,3,3,1,4,1,4,2,4,3,2,3,2,3,3,2,3,2,3,3,4,1,drag
+EMP0171,Division 1,11.0,White collar,Engineer,Night,Yes,2,1,4,3,3,4,2,3,4,1,4,5,3,3,1,2,1,4,3,4,3,3,2,2,2,2,2,2,3,3,3,3,1,drag
+EMP0364,Division 2,12.5,White collar,Specialist,Morning,No,3,2,4,2,3,3,2,3,2,2,4,4,4,5,4,4,2,3,3,3,4,3,2,2,3,3,4,1,3,3,3,3,1,drag
+EMP0090,Division 1,12.4,Blue collar,Senior operator,Morning,Yes,3,2,4,2,1,3,2,2,4,1,4,2,4,4,2,2,2,5,3,4,3,3,2,2,1,2,2,3,3,3,2,3,1,drag
+EMP0593,Division 3,3.5,Blue collar,Operator,Afternoon,No,4,4,2,4,4,2,5,4,2,4,1,5,5,5,5,5,4,2,4,1,4,4,4,3,4,5,4,3,4,4,4,4,1,drag
+EMP0033,Division 1,4.6,Blue collar,Senior operator,Night,Yes,2,2,4,2,2,4,2,3,3,2,3,3,2,1,3,2,1,4,1,4,3,2,3,3,2,2,1,2,2,4,1,3,1,drag
+EMP0346,Division 2,20.3,White collar,Specialist,Day (office),Yes,1,2,4,2,2,4,3,3,4,2,4,3,3,2,2,3,3,3,3,2,4,3,3,3,2,3,3,3,2,5,4,3,1,drag
+EMP0071,Division 1,6.6,Blue collar,Operator,Afternoon,No,1,2,5,2,1,4,2,3,4,1,3,2,3,3,1,2,2,4,1,3,3,3,3,3,4,1,2,1,1,4,2,3,1,drag
+EMP0094,Division 1,8.8,Blue collar,Team lead,Morning,Yes,1,2,5,3,3,4,2,3,5,2,5,3,4,2,3,2,3,5,1,4,3,2,2,1,2,3,2,2,1,3,4,2,1,drag
+EMP0083,Division 1,4.2,White collar,Specialist,Night,No,1,2,3,3,3,4,1,3,5,2,4,4,4,1,3,2,1,4,3,2,3,2,2,3,4,2,2,2,2,4,1,3,1,drag
+EMP0057,Division 1,4.5,White collar,Engineer,Afternoon,No,2,2,5,1,2,4,3,2,4,1,4,4,3,3,3,4,4,4,1,3,3,3,2,2,2,3,3,4,2,3,2,2,1,drag
+EMP0304,Division 2,2.6,White collar,Engineer,Afternoon,Yes,3,2,3,3,3,4,3,3,2,3,4,3,3,4,3,3,3,2,2,3,5,3,2,3,4,3,3,2,2,4,4,5,1,drag
+EMP0110,Division 1,4.0,Blue collar,Operator,Morning,Yes,1,2,5,2,2,3,3,2,4,1,4,2,4,4,1,3,1,4,2,3,3,2,1,2,2,3,3,4,1,3,3,2,1,drag
+EMP0121,Division 1,3.9,White collar,Engineer,Night,Yes,1,2,2,3,3,4,3,2,3,1,4,3,4,3,4,4,1,4,1,5,2,3,4,3,3,2,3,3,1,3,3,2,1,drag
+EMP0378,Division 2,12.9,Blue collar,Operator,Night,Yes,2,4,5,2,4,3,3,2,3,1,4,4,4,3,4,3,4,1,3,3,4,3,3,2,2,2,3,3,1,4,4,3,1,drag
+EMP0426,Division 2,7.2,Blue collar,Team lead,Morning,Yes,2,2,5,2,2,3,4,3,4,1,4,3,4,4,4,4,2,3,3,3,3,3,4,4,4,1,3,3,3,4,3,4,1,drag
+EMP0262,Division 1,3.7,Blue collar,Team lead,Night,No,3,2,5,3,2,4,1,1,4,1,5,2,3,3,3,4,3,4,2,4,3,2,3,2,2,2,3,2,2,5,2,3,1,drag
+EMP0435,Division 2,10.2,White collar,Engineer,Morning,Yes,2,2,5,2,2,3,4,3,3,2,3,3,3,3,4,5,1,3,3,2,5,3,3,3,4,3,2,2,4,4,3,3,1,drag
+EMP0503,Division 2,4.7,Blue collar,Operator,Night,Yes,3,4,4,3,2,3,5,3,3,3,5,4,4,1,3,4,4,2,3,4,5,4,3,2,3,2,3,3,2,3,2,3,1,drag
+EMP0163,Division 1,2.3,White collar,Supervisor,Afternoon,Yes,2,3,4,2,2,4,3,3,4,3,4,2,2,5,3,3,2,4,1,3,3,3,2,2,3,2,1,2,3,4,2,2,1,drag
+EMP0006,Division 1,12.3,Blue collar,Senior operator,Afternoon,Yes,2,2,5,2,2,3,2,2,3,1,3,3,4,1,4,5,2,4,1,4,4,2,1,2,1,3,2,3,3,3,2,2,1,drag
+EMP0379,Division 2,5.0,Blue collar,Team lead,Afternoon,Yes,4,1,4,2,2,2,4,3,3,2,4,4,4,2,4,4,4,3,1,3,3,3,3,3,3,2,3,2,2,4,4,1,1,drag
+EMP0312,Division 2,7.6,Blue collar,Operator,Morning,No,3,3,4,2,3,4,3,2,2,2,4,3,2,3,4,3,3,4,2,3,3,1,3,2,4,2,4,3,3,5,4,4,1,drag
+EMP0551,Division 2,11.1,Blue collar,Operator,Night,No,3,3,4,2,3,3,4,2,3,3,3,4,3,5,5,5,3,3,4,3,3,4,3,3,2,3,3,3,2,4,4,4,1,drag
+EMP0497,Division 2,9.1,White collar,Engineer,Morning,Yes,2,4,3,3,3,4,4,1,4,2,5,3,2,4,3,4,4,2,3,4,3,4,3,2,3,2,4,3,2,4,2,3,1,drag
+EMP0130,Division 1,13.6,Blue collar,Senior operator,Morning,Yes,3,2,5,3,1,3,1,4,5,1,4,2,3,4,3,2,2,3,2,5,4,3,2,3,3,3,2,2,2,2,2,2,1,drag
+EMP0573,Division 3,19.9,Blue collar,Senior operator,Night,No,4,4,2,4,4,1,5,4,1,5,2,6,5,6,5,6,5,1,3,2,4,3,5,5,4,5,3,5,4,5,5,4,1,drag

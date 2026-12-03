@@ -1,3 +1,6 @@
+import pandas as pd
+from pandas import DataFrame
+from scipy import stats
 from data import employee_data_reader
 from model.employee import Employee
 from model.quarter import Quarter
@@ -20,3 +23,4 @@ class NordlightService:
     def update_quarters(self):
         self.quarters = employee_data_reader.read_quarter_data("division_performance.csv")
 
+    def comparing_quarters(self, d1: DataFrame, d2: DataFrame):
