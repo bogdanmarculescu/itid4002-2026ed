@@ -1,3 +1,5 @@
+from typing import Dict
+
 import pandas as pd
 from pandas import DataFrame
 from scipy import stats
@@ -23,4 +25,102 @@ class NordlightService:
     def update_quarters(self):
         self.quarters = employee_data_reader.read_quarter_data("division_performance.csv")
 
+
+    def employee_comparison(self):
+        # add stuff to data? like timing?
+        d1 = pd.read_csv("data/org_health_survey.csv")
+        d1["measured"] = 2024
+        d2 = pd.read_csv("data/smelter_sparks_participants.csv")
+        d2["measured"] = 2025
+
+        result = self.employee_changes(d1, d2, "A1_free_to_decide")
+        return result
+
+    def employee_changes(self, before: DataFrame, after: DataFrame, score_column):
+        comparison = before[["employee_id", score_column]].merge(
+            after[["employee_id", score_column]],
+            on="employee_id",
+            suffixes=("_before", "_after")
+        ).dropna()
+
+        changes = (
+                comparison[f"{score_column}_after"]
+                - comparison[f"{score_column}_before"]
+        )
+
+        return {
+            "boosted": int((changes > 0).sum()),
+            "dragged": int((changes < 0).sum()),
+            "unchanged": int((changes == 0).sum()),
+            "average_change": float(changes.mean()),
+        }
+
+    def employee_change_magnitude(self, before: DataFrame, after: DataFrame, score_column):
+        comparison = before[["employee_id", score_column]].merge(
+            after[["employee_id", score_column]],
+            on="employee_id",
+            suffixes=("_before", "_after")
+        ).dropna()
+
+        changes = (
+                comparison[f"{score_column}_after"]
+                - comparison[f"{score_column}_before"]
+        )
+        improvements = changes[changes > 0]
+        declines = changes[changes < 0]
+
+        return {
+            "average_improvement": (
+                float(improvements.mean()) if len(improvements) else 0.0
+            ),
+            "average_decline": (
+                float(declines.mean()) if len(declines) else 0.0
+            ),
+            "largest_improvement": (
+                float(improvements.max()) if len(improvements) else 0.0
+            ),
+            "largest_decline": (
+                float(declines.min()) if len(declines) else 0.0
+            )
+        }
+
+
+
+
+    # Wider look at anaylsis - start
+    def effect_comparison(self):
+        # add stuff to data? like timing?
+        d1 = pd.read_csv("data/org_health_survey.csv")
+        d1["measured"] = 2024
+        d2 = pd.read_csv("data/smelter_sparks_participants.csv")
+        d2["measured"] = 2025
+
+        self.comparing_quarters(d1, d2)
+
     def comparing_quarters(self, d1: DataFrame, d2: DataFrame):
+        # can we merge them?
+        df = pd.concat([d1, d2], ignore_index=True)
+
+        #prepare question groups:
+        a_columns = [col for col in df.columns if col.startswith("A")]
+        b_columns = [col for col in df.columns if col.startswith("B")]
+        c_columns = [col for col in df.columns if col.startswith("C")]
+
+        groups = {
+            "A": a_columns,
+            "B": b_columns,
+            "C": c_columns,
+        }
+
+        for group, columns in groups.items():
+            print(group, len(columns), columns)
+
+        question_columns = a_columns + b_columns + c_columns
+
+
+        stats = df.groupby("measured")[question_columns].agg(
+            ["mean", "std", "median", "min", "max"]
+        )
+
+        print(stats)
+        print(stats.loc[2024, ("A1_free_to_decide", "mean")])

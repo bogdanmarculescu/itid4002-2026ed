@@ -22,3 +22,13 @@ async def get_quarter(request: Request):
     ns = request.app.state.nordlight_service
     return ns.get_quarters()
 
+
+@router.get("/comparison")
+async def get_comparison(request: Request):
+    ns = request.app.state.nordlight_service
+    return ns.effect_comparison()
+
+@router.get("/comparisonAll")
+async def get_comparison_overall(request: Request):
+    ns = request.app.state.nordlight_service
+    return ns.employee_comparison()
