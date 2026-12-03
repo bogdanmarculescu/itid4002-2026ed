@@ -68,5 +68,25 @@ def separate_graphs():
         chart_data = chart_data.sort_index()
         st.line_chart(chart_data, height=400)
 
+def one_graph_per_div():
+    st.subheader("Quarter Data Visualization - one graph per div")
+    divisions = sorted(df["division"].unique())
+    for division in divisions:
+        st.subheader(f"Quarter Data Visualization - {division}")
+        div_data=df[df["division"] == division]
+        div_data=div_data.sort_values("quarter")
+        chart_data = div_data.set_index("quarter")[
+            list(measurements.keys())
+        ]
+
+        st.line_chart(
+            chart_data,
+            height=500,
+        )
+
+        with st.expander("Underlying data"):
+            st.dataframe(div_data)
+
 
 separate_graphs()
+one_graph_per_div()
