@@ -54,3 +54,18 @@ def test_comparing_quarters():
     assert result["A_score"]["median"][2024] == float(3.0)
     assert result["A_score"]["median"][2025] == float(4.0)
 
+
+
+def test_comparing_quarters_full():
+    service = NordlightService()
+
+    before = pd.read_csv("data/org_health_survey.csv")
+    before["measured"]=2024
+
+    after = pd.read_csv("data/smelter_sparks_participants.csv")
+    after["measured"]=2025
+
+    result = service.comparing_quarters(before, after)
+
+
+    assert result.keys().__len__() == 145

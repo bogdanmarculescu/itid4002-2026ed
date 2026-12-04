@@ -124,5 +124,4 @@ class NordlightService:
         )
 
         print(stats)
-        #print(stats.loc[2024, ("A1_free_to_decide", "mean")])
         return stats
