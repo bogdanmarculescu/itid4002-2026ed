@@ -1,3 +1,4 @@
+from dataclasses import asdict
 from typing import Dict
 
 import pandas as pd
@@ -95,7 +96,7 @@ class NordlightService:
         d2 = pd.read_csv("data/smelter_sparks_participants.csv")
         d2["measured"] = 2025
 
-        self.comparing_quarters(d1, d2)
+        result = self.comparing_quarters(d1, d2)
 
     def comparing_quarters(self, d1: DataFrame, d2: DataFrame):
         # can we merge them?
@@ -123,4 +124,5 @@ class NordlightService:
         )
 
         print(stats)
-        print(stats.loc[2024, ("A1_free_to_decide", "mean")])
+        #print(stats.loc[2024, ("A1_free_to_decide", "mean")])
+        return stats
