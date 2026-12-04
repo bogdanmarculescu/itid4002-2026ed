@@ -2,6 +2,8 @@ import requests
 import streamlit as st
 import pandas as pd
 
+import plotly.express as px
+import plotly.graph_objs as go
 
 # The url where I get data from
 # MUST match the url offered by the router
@@ -24,27 +26,29 @@ def get_data():
     return response.json()
 
 # call this get_data function -
+def get_quarter_data() -> pd.DataFrame:
+    # function gets called
+    try:
+        data = get_data()
+    except requests.exceptions.RequestException as error:
+        st.error(f"So I ran into an error: {error}")
+        st.stop()
 
-# function gets called
-try:
-    data = get_data()
-except requests.exceptions.RequestException as error:
-    st.error(f"So I ran into an error: {error}")
-    st.stop()
-
-# Streamlit uses
-# Set the data up as data frames
-df = pd.DataFrame(data)
+    # Streamlit uses
+    # Set the data up as data frames
+    df = pd.DataFrame(data)
+    return df
 
 measurements = {
         "oee_pct": "Overall Equipment Effectiveness",
-        "scrap_rate": "Scrap Rate %",
+        "scrap_rate_pct": "Scrap Rate %",
         "absenteeism_rate_pct": "Absenteeism Rate %",
         "employee_turnover_ann_pct": "Employee Turnover Annual %",
     }
 
 def all_in_one_graph():
     # visualization stuff for clarity
+    df = get_quarter_data()
     st.subheader("Visualization 1")
     st.dataframe(df)
 
@@ -53,6 +57,7 @@ def all_in_one_graph():
     st.line_chart(chart_data["absenteeism_rate_pct"])
 
 def separate_graphs():
+    df = get_quarter_data()
     st.subheader("Visualization 2")
     st.dataframe(df)
 
@@ -69,6 +74,7 @@ def separate_graphs():
         st.line_chart(chart_data, height=400)
 
 def one_graph_per_div():
+    df = get_quarter_data()
     st.subheader("Quarter Data Visualization - one graph per div")
     divisions = sorted(df["division"].unique())
     for division in divisions:
@@ -88,5 +94,41 @@ def one_graph_per_div():
             st.dataframe(div_data)
 
 
+def boxplot_test():
+    st.subheader("Boxplots")
+    survey_data = pd.read_csv("data/smelter_sparks_participants.csv")
+
+    # prepare question groups:
+    a_columns = [col for col in survey_data.columns if col.startswith("A")]
+    b_columns = [col for col in survey_data.columns if col.startswith("B")]
+    c_columns = [col for col in survey_data.columns if col.startswith("C")]
+
+    boxplot_by_bucket(survey_data, a_columns)
+    boxplot_by_bucket(survey_data, b_columns)
+    boxplot_by_bucket(survey_data, c_columns)
+
+
+def boxplot_by_bucket(input_data: pd.DataFrame, bucket: list):
+    st.subheader(f"Bucket {bucket[0][0]}")
+    cols = st.columns(len(bucket))
+    for i, ac in enumerate(bucket):
+        with cols[i]:
+            fig = px.box(
+                input_data,
+                x="division",
+                y=ac,
+                points="outliers",
+                title=f"{ac}",
+                color="division",
+            )
+            fig.update_layout(
+                showlegend=False,
+                margin=dict(l=10, r=10, b=40, t=10),
+            )
+            st.plotly_chart(fig, use_container_width=True)
+
+
 separate_graphs()
 one_graph_per_div()
+
+boxplot_test()
