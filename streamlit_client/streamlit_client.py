@@ -103,7 +103,12 @@ def boxplot_test():
     b_columns = [col for col in survey_data.columns if col.startswith("B")]
     c_columns = [col for col in survey_data.columns if col.startswith("C")]
 
+    rev_columns = [col for col in survey_data.columns if col.endswith("_rev")]
+
     boxplot_by_bucket(survey_data, a_columns)
+
+    print("omg, I got here!")
+    raise
     boxplot_by_bucket(survey_data, b_columns)
     boxplot_by_bucket(survey_data, c_columns)
 
@@ -128,7 +133,7 @@ def boxplot_by_bucket(input_data: pd.DataFrame, bucket: list):
             st.plotly_chart(fig, use_container_width=True)
 
 
-separate_graphs()
-one_graph_per_div()
+# separate_graphs()
+# one_graph_per_div()
 
 boxplot_test()

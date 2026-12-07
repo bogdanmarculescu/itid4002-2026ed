@@ -34,20 +34,29 @@ class NordlightService:
         d2 = pd.read_csv("data/smelter_sparks_participants.csv")
         d2["measured"] = 2025
 
+        survey_overview = pd.read_excel("data/survey_overview.xlsx")
+
+        # Go through the entire dataset and normalize values
+        # each entry, based on which scale it's in, assign a normalized value
+
+        # Go through the entire dataset, and reverse those values that are _rev
+
         result = self.employee_changes(d1, d2, "A1_free_to_decide")
         return result
 
     def employee_changes(self, before: DataFrame, after: DataFrame, score_column):
-        comparison = before[["employee_id", score_column]].merge(
-            after[["employee_id", score_column]],
-            on="employee_id",
-            suffixes=("_before", "_after")
-        ).dropna()
+        comparison = (before[["employee_id", score_column]]
+                      .merge(
+                after[["employee_id", score_column]],
+                on="employee_id",
+                suffixes=("_before", "_after")
+        ).dropna())
 
         changes = (
                 comparison[f"{score_column}_after"]
                 - comparison[f"{score_column}_before"]
         )
+
 
         return {
             "boosted": int((changes > 0).sum()),
