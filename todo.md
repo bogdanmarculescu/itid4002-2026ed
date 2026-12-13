@@ -3,9 +3,9 @@
 
 
 Immediate steps
-1. [ ] separating business logic from scaffolding
+1. [x] separating business logic from scaffolding
 2. [x] reading data from file
-3. [ ] connecting read data to rest of system
+3. [x] connecting read data to rest of system
 
 
 # Overall 
@@ -32,7 +32,7 @@ Immediate steps
 
 
 
-# Bogdan's product backlog
+# Bogdan's product backlog 2026-12-07
 
 1. [ ] User stories
    2. [ ] As a manager, I want to 
@@ -42,6 +42,8 @@ Immediate steps
       6. [ ] review structure
 
 
+2026-12-09
 
+Bug found - sort out input data for pipeline
 
 

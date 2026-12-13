@@ -108,7 +108,6 @@ def boxplot_test():
     boxplot_by_bucket(survey_data, a_columns)
 
     print("omg, I got here!")
-    raise
     boxplot_by_bucket(survey_data, b_columns)
     boxplot_by_bucket(survey_data, c_columns)
 

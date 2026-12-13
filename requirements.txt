@@ -7,3 +7,4 @@ pytest
 pandas
 plotly
 openpyxl
+scikit-learn

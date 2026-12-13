@@ -3,10 +3,12 @@ from typing import Dict
 
 import pandas as pd
 from pandas import DataFrame
-from scipy import stats
 from data import employee_data_reader
+from data import read_survey_data
 from model.employee import Employee
 from model.quarter import Quarter
+
+from pipeline import pipeline
 
 
 class NordlightService:
@@ -33,6 +35,8 @@ class NordlightService:
         d1["measured"] = 2024
         d2 = pd.read_csv("data/smelter_sparks_participants.csv")
         d2["measured"] = 2025
+
+        d3 = pipeline
 
         survey_overview = pd.read_excel("data/survey_overview.xlsx")
 
