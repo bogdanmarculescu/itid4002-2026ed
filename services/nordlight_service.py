@@ -8,8 +8,9 @@ from data import read_survey_data
 from model.employee import Employee
 from model.quarter import Quarter
 
-from pipeline import pipeline
+import re
 
+from pipeline.pipeline import SurveyPipeline
 
 class NordlightService:
     def __init__(self):
@@ -104,12 +105,26 @@ class NordlightService:
     # Wider look at anaylsis - start
     def effect_comparison(self):
         # add stuff to data? like timing?
-        d1 = pd.read_csv("data/org_health_survey.csv")
+        #d1_old = pd.read_csv("data/org_health_survey.csv")
+
+        d1 = read_survey_data.read_survey_data("data/org_health_survey.csv")
         d1["measured"] = 2024
-        d2 = pd.read_csv("data/smelter_sparks_participants.csv")
+
+        d2 = read_survey_data.read_survey_data("data/smelter_sparks_participants.csv")
         d2["measured"] = 2025
 
-        result = self.comparing_quarters(d1, d2)
+        # here I want to add my pipeline
+        processing_pipeline = SurveyPipeline();
+
+        d3 = pd.concat([d1, d2], ignore_index=True)
+
+        processing_pipeline.fit(d3)
+
+        d1 = processing_pipeline.transform(d1)
+        d2 = processing_pipeline.transform(d2)
+
+        result = self.comparing_quarters_with_pipelines(d1, d2)
+        return result
 
     def comparing_quarters(self, d1: DataFrame, d2: DataFrame):
         # can we merge them?
@@ -138,3 +153,30 @@ class NordlightService:
 
         print(stats)
         return stats
+
+    def comparing_quarters_with_pipelines(self, d1: DataFrame, d2: DataFrame):
+        #identify survey columns
+        columns = [
+            col for col in d1.columns
+            if re.match(r"^[A-Z]\d+_", col) and col in d2.columns
+        ]
+
+        comparison = []
+
+        for col in columns:
+            mean1 = d1[col].mean()
+            mean2 = d2[col].mean()
+
+            sd1 = d1[col].std()
+            sd2 = d2[col].std()
+
+            comparison.append({
+                "measurement": col,
+                "mean_d1": round(float(mean1), 3),
+                "mean_d2": round(float(mean2), 3),
+                "sd_d1": round(float(sd1), 3),
+                "sd_d2": round(float(sd2), 3),
+                "mean_difference": round(float(mean2 - mean1), 3)
+            })
+
+        return comparison

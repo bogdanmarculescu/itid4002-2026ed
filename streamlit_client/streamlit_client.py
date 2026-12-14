@@ -7,7 +7,8 @@ import plotly.graph_objs as go
 
 # The url where I get data from
 # MUST match the url offered by the router
-API_URL = "http://127.0.0.1:8000/nordlight/quarter"
+#update this to make sense
+API_URL = "http://127.0.0.1:8000/nordlight"
 
 
 # Setting up what streamlit looks like
@@ -21,7 +22,7 @@ st.title("NordLight Visualizations")
 
 # function for reading data
 def get_data():
-    response = requests.get(API_URL)
+    response = requests.get(API_URL+"/quarter")
     response.raise_for_status()
     return response.json()
 
@@ -94,8 +95,18 @@ def one_graph_per_div():
             st.dataframe(div_data)
 
 
+def get_participant_data(url: str):
+    response = requests.get(url)
+    response.raise_for_status()
+    return response.json()
+
 def boxplot_test():
     st.subheader("Boxplots")
+
+    #this should not be reading data
+    # "/compareParticipants"
+
+
     survey_data = pd.read_csv("data/smelter_sparks_participants.csv")
 
     # prepare question groups:
@@ -135,4 +146,30 @@ def boxplot_by_bucket(input_data: pd.DataFrame, bucket: list):
 # separate_graphs()
 # one_graph_per_div()
 
+def participant_test():
+    data = get_participant_data(API_URL + "/compareParticipants")
+    st.subheader("Participant Comparison")
+    st.dataframe(data)
+
+    #From here it's a display issue.
+    print("I think i got data")
+    st.dataframe(
+        data,
+        use_container_width=True
+    )
+    fig = px.bar(
+        data,
+        x="measurement",
+        y=["mean_d1", "mean_d2"],
+        barmode="group",
+        title="Mean score comparison",
+        labels={
+            "value": "Mean score",
+            "measurement": "Survey question",
+            "variable": "Survey period"
+        }
+    )
+    st.plotly_chart(fig, use_container_width=True)
+
 boxplot_test()
+participant_test()
