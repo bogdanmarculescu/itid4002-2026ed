@@ -4,7 +4,6 @@ import re
 import pandas as pd
 
 class ColumnNormalizer(BaseEstimator, TransformerMixin):
-
     def fit(self, X, y=None):
         # Identify survey columns (A1_, B1_, C1_, E1_, etc.)
         self.columns = [
@@ -58,15 +57,19 @@ class ReverseColumns(BaseEstimator, TransformerMixin):
 
         return result
 
-processing_pipeline = Pipeline([
-    ("normalize", ColumnNormalizer()),
-    ("reverse", ReverseColumns())
-])
 
-survey_data = pd.read_csv("org_health_survey.csv")
+class SurveyPipeline(Pipeline):
+    def __init__(self):
+        steps = [
+            ("normalize", ColumnNormalizer()),
+            ("reverse", ReverseColumns())
+        ]
+        Pipeline.__init__(self, steps=steps)
 
-processed_data = processing_pipeline.fit_transform(
-    survey_data
-)
+#survey_data = pd.read_csv("org_health_survey.csv")
 
-print(processed_data)
+#processed_data = processing_pipeline.fit_transform(
+#    survey_data
+#)
+
+#print(processed_data)

@@ -23,8 +23,8 @@ async def get_quarter(request: Request):
     return ns.get_quarters()
 
 
-@router.get("/comparison")
-async def get_comparison(request: Request):
+@router.get("/comparisonPipeline")
+async def get_comparison_pipeline(request: Request):
     ns = request.app.state.nordlight_service
     return ns.effect_comparison()
 

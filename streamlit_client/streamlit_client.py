@@ -8,6 +8,7 @@ import plotly.graph_objs as go
 # The url where I get data from
 # MUST match the url offered by the router
 API_URL = "http://127.0.0.1:8000/nordlight/quarter"
+API_URL_SURVEY = "http://127.0.0.1:8000/nordlight/comparisonPipeline"
 
 
 # Setting up what streamlit looks like
@@ -135,4 +136,33 @@ def boxplot_by_bucket(input_data: pd.DataFrame, bucket: list):
 # separate_graphs()
 # one_graph_per_div()
 
+def get_comparison_pipeline():
+    response = requests.get(API_URL_SURVEY)
+    response.raise_for_status()
+    return pd.DataFrame(response.json())
+
+
+def comparison_plot():
+    st.subheader("Comparison")
+    comparison = get_comparison_pipeline()
+    print("I think i got data")
+    st.dataframe(
+        comparison,
+        use_container_width=True
+    )
+    fig = px.bar(
+        comparison,
+        x="measurement",
+        y=["mean_d1", "mean_d2"],
+        barmode="group",
+        title="Mean score comparison",
+        labels={
+            "value": "Mean score",
+            "measurement": "Survey question",
+            "variable": "Survey period"
+        }
+    )
+    st.plotly_chart(fig, use_container_width=True)
+
 boxplot_test()
+comparison_plot()
