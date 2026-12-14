@@ -32,3 +32,9 @@ async def get_comparison(request: Request):
 async def get_comparison_overall(request: Request):
     ns = request.app.state.nordlight_service
     return ns.employee_comparison()
+
+@router.get("/compareParticipants")
+async def get_comparison_overall(request: Request):
+    ns = request.app.state.nordlight_service
+    result = ns.effect_comparison()
+    return result

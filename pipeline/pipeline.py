@@ -63,10 +63,19 @@ processing_pipeline = Pipeline([
     ("reverse", ReverseColumns())
 ])
 
-survey_data = pd.read_csv("org_health_survey.csv")
 
-processed_data = processing_pipeline.fit_transform(
-    survey_data
-)
+class SurveyPipeline(Pipeline):
+    def __init__(self):
+        steps = [
+            ("normalize", ColumnNormalizer()),
+            ("reverse", ReverseColumns())
+        ]
+        Pipeline.__init__(self, steps=steps)
 
-print(processed_data)
+#survey_data = pd.read_csv("org_health_survey.csv")
+
+#processed_data = processing_pipeline.fit_transform(
+#    survey_data
+#)
+
+#print(processed_data)
