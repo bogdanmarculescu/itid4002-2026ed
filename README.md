@@ -16,4 +16,7 @@
 - http://127.0.0.1:8000/hello/Bogdan
 - http://127.0.0.1:8000/employees/happy/7
 - Interactive docs: http://127.0.0.1:8000/docs
+
+
+Instructions for delivery can be found in [documentation/delivery_checklist.md](documentation/delivery_checklist.md)
  
